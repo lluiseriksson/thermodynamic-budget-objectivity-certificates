@@ -1,0 +1,78 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C03",
+  "mode": "creation_and_misalignment",
+  "description": "Exact critical angle boundary q=e*=1/8 (theta_c), inner error e1*=0 hits Landauer ceiling W=R kBT ln 2",
+  "R": 12,
+  "e_star": [
+    1,
+    8
+  ],
+  "q_sin2_half_theta": [
+    1,
+    8
+  ],
+  "prior_p": [
+    1,
+    2
+  ],
+  "delta_bracket": [
+    [
+      135891,
+      250000
+    ],
+    [
+      108713,
+      200000
+    ]
+  ],
+  "H_event_bracket": [
+    [
+      999999,
+      1000000
+    ],
+    [
+      1000001,
+      1000000
+    ]
+  ],
+  "W_min_landauer_units_bracket": [
+    [
+      2738613,
+      500000
+    ],
+    [
+      5477227,
+      1000000
+    ]
+  ],
+  "reachable": true,
+  "intersubjectivity": {
+    "flip_error_e": [
+      1,
+      8
+    ],
+    "Agr": [
+      6920643601,
+      34359738368
+    ],
+    "Bias": [
+      0,
+      1
+    ]
+  },
+  "e1_star": [
+    0,
+    1
+  ],
+  "W_opt_misaligned_landauer_bracket": [
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      1
+    ]
+  ]
+}

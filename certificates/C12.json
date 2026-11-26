@@ -1,0 +1,80 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C12",
+  "mode": "maintenance_and_speed_limit",
+  "description": "Relaxed-deficit regime (e*=1/4, contrast 1/2) with zero-gap thermal invariance witness (p0=p1=1/2)",
+  "R": 20,
+  "e_star": [
+    1,
+    4
+  ],
+  "gamma_rate": [
+    1,
+    50
+  ],
+  "g_delta_bracket": [
+    [
+      4953,
+      12500
+    ],
+    [
+      396241,
+      1000000
+    ]
+  ],
+  "P_min_landauer_per_time_bracket": [
+    [
+      4953,
+      31250
+    ],
+    [
+      158497,
+      1000000
+    ]
+  ],
+  "speed_limit": {
+    "Sigma_nats": [
+      5,
+      1
+    ],
+    "A_activity": [
+      10,
+      1
+    ],
+    "admissible": true
+  },
+  "controlled_flip_witness": {
+    "p0": [
+      1,
+      2
+    ],
+    "p1": [
+      1,
+      2
+    ],
+    "D_after": [
+      0,
+      1
+    ],
+    "M_after": [
+      0,
+      1
+    ]
+  },
+  "constant_affinity": {
+    "affinity_f": [
+      1,
+      10
+    ],
+    "excess_factor_bracket": [
+      [
+        1000833,
+        1000000
+      ],
+      [
+        500417,
+        500000
+      ]
+    ]
+  }
+}

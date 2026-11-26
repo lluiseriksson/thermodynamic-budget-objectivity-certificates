@@ -1,0 +1,23 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C05",
+  "mode": "adversary_access_and_sector_erasure",
+  "description": "Access impossibility below threshold: R=12, R_min=5 -> k_min=8, adversary has k=7 < 8 (5 survive)",
+  "R": 12,
+  "R_min": 5,
+  "k_access": 7,
+  "k_min": 8,
+  "can_reduce_objectivity": false,
+  "min_surviving_records": 5,
+  "parity_extraction": {
+    "k_perfect_copies": 7,
+    "W_ext_landauer_units": [
+      6,
+      1
+    ],
+    "net_residue_landauer_units": [
+      1,
+      1
+    ]
+  }
+}

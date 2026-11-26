@@ -1,0 +1,68 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C04",
+  "mode": "creation_and_misalignment",
+  "description": "Super-critical misalignment q=1/6 > e*=1/10 (beyond theta_c): objectivity unreachable at any work, biased prior p=1/4",
+  "R": 6,
+  "e_star": [
+    1,
+    10
+  ],
+  "q_sin2_half_theta": [
+    1,
+    6
+  ],
+  "prior_p": [
+    1,
+    4
+  ],
+  "delta_bracket": [
+    [
+      93799,
+      200000
+    ],
+    [
+      117249,
+      250000
+    ]
+  ],
+  "H_event_bracket": [
+    [
+      405639,
+      500000
+    ],
+    [
+      811279,
+      1000000
+    ]
+  ],
+  "W_min_landauer_units_bracket": [
+    [
+      2584753,
+      1000000
+    ],
+    [
+      1292377,
+      500000
+    ]
+  ],
+  "reachable": false,
+  "intersubjectivity": {
+    "flip_error_e": [
+      1,
+      10
+    ],
+    "Agr": [
+      265721,
+      500000
+    ],
+    "Bias": [
+      1,
+      20
+    ]
+  },
+  "witness_e1": [
+    0,
+    1
+  ]
+}

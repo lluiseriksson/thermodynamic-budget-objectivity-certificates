@@ -1,0 +1,54 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C06",
+  "mode": "adversary_access_and_sector_erasure",
+  "description": "Exact access threshold k=k_min=8 reduces R=12 below R_min=5 via silent CNOT consolidation (Sigma_eA = 0)",
+  "R": 12,
+  "R_min": 5,
+  "k_access": 8,
+  "k_min": 8,
+  "can_reduce_objectivity": true,
+  "min_surviving_records": 4,
+  "sector_second_law": {
+    "operation": "silent_consolidation",
+    "k_sector_copies": 8,
+    "copy_flip_error_e": [
+      0,
+      1
+    ],
+    "Sigma_A_nats": [
+      0,
+      1
+    ],
+    "I_i_nats_bracket": [
+      [
+        693147,
+        1000000
+      ],
+      [
+        173287,
+        250000
+      ]
+    ],
+    "I_f_nats_bracket": [
+      [
+        693147,
+        1000000
+      ],
+      [
+        173287,
+        250000
+      ]
+    ],
+    "Sigma_eA_nats_bracket": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  }
+}

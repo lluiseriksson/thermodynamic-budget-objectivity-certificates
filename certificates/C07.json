@@ -1,0 +1,75 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C07",
+  "mode": "adversary_access_and_sector_erasure",
+  "description": "Complete sector erasure of k=10 perfect copies: extracts 9 kBT ln 2 while dissipating exactly 1 bit (I_i = ln 2)",
+  "R": 10,
+  "R_min": 1,
+  "k_access": 10,
+  "k_min": 10,
+  "can_reduce_objectivity": true,
+  "min_surviving_records": 0,
+  "parity_extraction": {
+    "k_perfect_copies": 10,
+    "W_ext_landauer_units": [
+      9,
+      1
+    ],
+    "net_residue_landauer_units": [
+      1,
+      1
+    ]
+  },
+  "sector_second_law": {
+    "operation": "complete_sector_erasure",
+    "k_sector_copies": 10,
+    "copy_flip_error_e": [
+      0,
+      1
+    ],
+    "Sigma_A_nats": [
+      0,
+      1
+    ],
+    "I_i_nats_bracket": [
+      [
+        693147,
+        1000000
+      ],
+      [
+        173287,
+        250000
+      ]
+    ],
+    "I_f_nats_bracket": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "W_ext_kBT_bracket": [
+      [
+        1559581,
+        250000
+      ],
+      [
+        249533,
+        40000
+      ]
+    ],
+    "Sigma_eA_nats_bracket": [
+      [
+        693147,
+        1000000
+      ],
+      [
+        173287,
+        250000
+      ]
+    ]
+  }
+}

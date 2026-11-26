@@ -1,0 +1,46 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C10",
+  "mode": "maintenance_and_speed_limit",
+  "description": "Sub-bound speed-limit violation witness (2*Sigma*A = 60 < 64) at R=10, e*=1/10: ruled out for independent zero-gap broadcasting",
+  "R": 10,
+  "e_star": [
+    1,
+    10
+  ],
+  "gamma_rate": [
+    1,
+    10
+  ],
+  "g_delta_bracket": [
+    [
+      126797,
+      100000
+    ],
+    [
+      1267971,
+      1000000
+    ]
+  ],
+  "P_min_landauer_per_time_bracket": [
+    [
+      126797,
+      100000
+    ],
+    [
+      1267971,
+      1000000
+    ]
+  ],
+  "speed_limit": {
+    "Sigma_nats": [
+      3,
+      1
+    ],
+    "A_activity": [
+      10,
+      1
+    ],
+    "admissible": false
+  }
+}

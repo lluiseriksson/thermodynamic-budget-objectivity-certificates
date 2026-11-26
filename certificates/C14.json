@@ -1,0 +1,47 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C14",
+  "mode": "instrument_budget_and_propagation",
+  "instrument": "calorimeter_channel_budget",
+  "description": "Chung Sec. IX total-absorption calorimeter hadron shower at 20 GeV (2.1% one-observable vs 1.29% full record)",
+  "E_GeV": [
+    20,
+    1
+  ],
+  "stochastic_term_pct_sqrtGeV": [
+    11,
+    2
+  ],
+  "constant_term_pct": [
+    3,
+    10
+  ],
+  "single_observable_res_pct": [
+    21,
+    10
+  ],
+  "full_record_res_pct": [
+    129,
+    100
+  ],
+  "quadrature_res_sq_pct2_bracket": [
+    [
+      641,
+      400
+    ],
+    [
+      641,
+      400
+    ]
+  ],
+  "variance_reduction_factor_bracket": [
+    [
+      53,
+      20
+    ],
+    [
+      26501,
+      10000
+    ]
+  ]
+}

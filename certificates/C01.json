@@ -1,0 +1,105 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C01",
+  "mode": "creation_and_misalignment",
+  "description": "Pointer-basis creation (q=0), uniform bit, R=10, e*=1/10, with 20-step finite-speed staircase",
+  "R": 10,
+  "e_star": [
+    1,
+    10
+  ],
+  "q_sin2_half_theta": [
+    0,
+    1
+  ],
+  "prior_p": [
+    1,
+    2
+  ],
+  "delta_bracket": [
+    [
+      93799,
+      200000
+    ],
+    [
+      117249,
+      250000
+    ]
+  ],
+  "H_event_bracket": [
+    [
+      999999,
+      1000000
+    ],
+    [
+      1000001,
+      1000000
+    ]
+  ],
+  "W_min_landauer_units_bracket": [
+    [
+      1327511,
+      250000
+    ],
+    [
+      1062009,
+      200000
+    ]
+  ],
+  "reachable": true,
+  "intersubjectivity": {
+    "flip_error_e": [
+      1,
+      10
+    ],
+    "Agr": [
+      1743392201,
+      5000000000
+    ],
+    "Bias": [
+      0,
+      1
+    ]
+  },
+  "e1_star": [
+    1,
+    10
+  ],
+  "W_opt_misaligned_landauer_bracket": [
+    [
+      1327511,
+      250000
+    ],
+    [
+      1062009,
+      200000
+    ]
+  ],
+  "source_preserved_check": {
+    "I_sum_bits": [
+      5311,
+      1000
+    ],
+    "I_fin_bits": [
+      1,
+      1
+    ]
+  },
+  "staircase": {
+    "e": [
+      1,
+      10
+    ],
+    "M_steps": 20,
+    "excess_per_register_kBT_bracket": [
+      [
+        5493,
+        250000
+      ],
+      [
+        21973,
+        1000000
+      ]
+    ]
+  }
+}

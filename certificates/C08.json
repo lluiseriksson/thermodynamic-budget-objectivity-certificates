@@ -1,0 +1,64 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C08",
+  "mode": "adversary_access_and_sector_erasure",
+  "description": "Noisy k=2 BSC(e=0.1) reversible marginal extraction (Chung Sec. VI): W_ext ~ 0.222 kBT, Sigma_A = 0, Sigma_eA = I(eps:E1 E2) ~ 0.514 nats",
+  "R": 5,
+  "R_min": 4,
+  "k_access": 2,
+  "k_min": 2,
+  "can_reduce_objectivity": true,
+  "min_surviving_records": 3,
+  "sector_second_law": {
+    "operation": "complete_sector_erasure",
+    "k_sector_copies": 2,
+    "copy_flip_error_e": [
+      1,
+      10
+    ],
+    "Sigma_A_nats": [
+      0,
+      1
+    ],
+    "I_i_nats_bracket": [
+      [
+        257187,
+        500000
+      ],
+      [
+        823,
+        1600
+      ]
+    ],
+    "I_f_nats_bracket": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "W_ext_kBT_bracket": [
+      [
+        221753,
+        1000000
+      ],
+      [
+        110877,
+        500000
+      ]
+    ],
+    "Sigma_eA_nats_bracket": [
+      [
+        257187,
+        500000
+      ],
+      [
+        823,
+        1600
+      ]
+    ]
+  }
+}

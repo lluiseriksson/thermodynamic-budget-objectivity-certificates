@@ -1,0 +1,114 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C09",
+  "mode": "maintenance_and_speed_limit",
+  "description": "Speed-limit saturation boundary at R=10, e*=1/10 (contrast 4/5): 2*Sigma*A = 64 exactly, with persistence horizon & (D,M) swap",
+  "R": 10,
+  "e_star": [
+    1,
+    10
+  ],
+  "gamma_rate": [
+    1,
+    100
+  ],
+  "g_delta_bracket": [
+    [
+      126797,
+      100000
+    ],
+    [
+      1267971,
+      1000000
+    ]
+  ],
+  "P_min_landauer_per_time_bracket": [
+    [
+      126797,
+      1000000
+    ],
+    [
+      63399,
+      500000
+    ]
+  ],
+  "speed_limit": {
+    "Sigma_nats": [
+      4,
+      1
+    ],
+    "A_activity": [
+      8,
+      1
+    ],
+    "admissible": true
+  },
+  "persistence_horizon": {
+    "e0": [
+      1,
+      50
+    ],
+    "t_hor_bracket": [
+      [
+        3646431,
+        200000
+      ],
+      [
+        4558039,
+        250000
+      ]
+    ]
+  },
+  "controlled_flip_witness": {
+    "p0": [
+      4,
+      5
+    ],
+    "p1": [
+      4,
+      5
+    ],
+    "D_after": [
+      3,
+      5
+    ],
+    "M_after": [
+      0,
+      1
+    ]
+  },
+  "parallel_vs_sequential": {
+    "a_cap": [
+      2,
+      1
+    ],
+    "tau": [
+      5,
+      1
+    ],
+    "Sigma_par_min": [
+      8,
+      25
+    ],
+    "Sigma_seq_min": [
+      16,
+      5
+    ]
+  },
+  "constant_affinity": {
+    "affinity_f": [
+      1,
+      5
+    ],
+    "excess_factor_bracket": [
+      [
+        1003331,
+        1000000
+      ],
+      [
+        250833,
+        250000
+      ]
+    ]
+  }
+}

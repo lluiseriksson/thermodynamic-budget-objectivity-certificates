@@ -1,0 +1,6 @@
+name = "thermo-objectivity-cert"
+version = "1.0.0"
+defaultTargets = ["ThermoObjectivityCert"]
+
+[[lean_lib]]
+name = "ThermoObjectivityCert"

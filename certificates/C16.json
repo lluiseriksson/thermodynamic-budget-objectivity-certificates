@@ -1,0 +1,39 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C16",
+  "mode": "instrument_budget_and_propagation",
+  "instrument": "resource_boundary_biological_bridge",
+  "description": "Resource-Boundary horizon breach: R=1000, e*=1/100, gamma=10^6 s^-1 at T=310 K exceeds 5e5 ATP/s mitochondrion budget",
+  "T_K": [
+    310,
+    1
+  ],
+  "R": 1000,
+  "e_star": [
+    1,
+    100
+  ],
+  "gamma_per_s": [
+    1000000,
+    1
+  ],
+  "atp_free_energy_meV": [
+    500,
+    1
+  ],
+  "atp_budget_per_s": [
+    500000,
+    1
+  ],
+  "atp_per_s_required_bracket": [
+    [
+      120297749191,
+      1000
+    ],
+    [
+      15037218649,
+      125
+    ]
+  ],
+  "within_resource_boundary": false
+}

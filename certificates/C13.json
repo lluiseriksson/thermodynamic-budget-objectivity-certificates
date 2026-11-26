@@ -1,0 +1,87 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C13",
+  "mode": "instrument_budget_and_propagation",
+  "instrument": "adiabatic_drift_filter",
+  "description": "Chung Sec. IX adiabatic magnetic drift filter reference point (1 T, 28 GHz, 0.66 meV, r=10 m)",
+  "v_z_m_per_s": [
+    260000,
+    1
+  ],
+  "r_lab_m": [
+    10,
+    1
+  ],
+  "nu_entry_GHz": [
+    28,
+    1
+  ],
+  "E_rad_meV": [
+    33,
+    50
+  ],
+  "c_gamma": [
+    97,
+    100
+  ],
+  "outrun_ratio_bracket": [
+    [
+      1153047,
+      1000
+    ],
+    [
+      144131,
+      125
+    ]
+  ],
+  "t_flight_ns_bracket": [
+    [
+      8339,
+      250
+    ],
+    [
+      33357,
+      1000
+    ]
+  ],
+  "T_entry_quantum_K_bracket": [
+    [
+      13437,
+      10000
+    ],
+    [
+      6719,
+      5000
+    ]
+  ],
+  "hw_entry_meV_bracket": [
+    [
+      57899,
+      500000
+    ],
+    [
+      115799,
+      1000000
+    ]
+  ],
+  "mean_photons_bracket": [
+    [
+      11399,
+      2000
+    ],
+    [
+      14249,
+      2500
+    ]
+  ],
+  "sigma2_meV2_bracket": [
+    [
+      139,
+      2500
+    ],
+    [
+      55601,
+      1000000
+    ]
+  ]
+}

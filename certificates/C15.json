@@ -1,0 +1,39 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C15",
+  "mode": "instrument_budget_and_propagation",
+  "instrument": "resource_boundary_biological_bridge",
+  "description": "Resource-Boundary Regime II sustainable biological objectivity: R=100, e*=1/10, gamma=10^4 s^-1 at T=310 K (< 5e5 ATP/s)",
+  "T_K": [
+    310,
+    1
+  ],
+  "R": 100,
+  "e_star": [
+    1,
+    10
+  ],
+  "gamma_per_s": [
+    10000,
+    1
+  ],
+  "atp_free_energy_meV": [
+    500,
+    1
+  ],
+  "atp_budget_per_s": [
+    500000,
+    1
+  ],
+  "atp_per_s_required_bracket": [
+    [
+      5869607,
+      125
+    ],
+    [
+      46956857,
+      1000
+    ]
+  ],
+  "within_resource_boundary": true
+}

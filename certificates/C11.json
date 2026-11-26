@@ -1,0 +1,96 @@
+{
+  "schema": "THERMO-OBJECTIVITY-CERT-1.0",
+  "cert_id": "C11",
+  "mode": "maintenance_and_speed_limit",
+  "description": "High-fidelity maintenance divergence (e*=1/100) vs relaxed constant-affinity drive (f=2)",
+  "R": 5,
+  "e_star": [
+    1,
+    100
+  ],
+  "gamma_rate": [
+    1,
+    1
+  ],
+  "g_delta_bracket": [
+    [
+      50756,
+      15625
+    ],
+    [
+      649677,
+      200000
+    ]
+  ],
+  "P_min_landauer_per_time_bracket": [
+    [
+      16241923,
+      1000000
+    ],
+    [
+      4060481,
+      250000
+    ]
+  ],
+  "speed_limit": {
+    "Sigma_nats": [
+      25,
+      1
+    ],
+    "A_activity": [
+      1,
+      1
+    ],
+    "admissible": true
+  },
+  "persistence_horizon": {
+    "e0": [
+      0,
+      1
+    ],
+    "t_hor_bracket": [
+      [
+        10101,
+        500000
+      ],
+      [
+        20203,
+        1000000
+      ]
+    ]
+  },
+  "parallel_vs_sequential": {
+    "a_cap": [
+      1,
+      1
+    ],
+    "tau": [
+      1,
+      1
+    ],
+    "Sigma_par_min": [
+      2401,
+      1000
+    ],
+    "Sigma_seq_min": [
+      2401,
+      200
+    ]
+  },
+  "constant_affinity": {
+    "affinity_f": [
+      2,
+      1
+    ],
+    "excess_factor_bracket": [
+      [
+        262607,
+        200000
+      ],
+      [
+        328259,
+        250000
+      ]
+    ]
+  }
+}
